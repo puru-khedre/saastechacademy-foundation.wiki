@@ -1,25 +1,29 @@
-# Activity 2
+# Activity 3
 
-    Order Id: HWMDEMO1001
-    Order Status: Cancelled
-    Order Items: any two products from catalog.
-    Order Items Status: Cancelled
-    Customer Name: Mark Tailor
-    Shipping Address:
-    HotWax Media Inc.
-    136 S MAIN ST #A200
-    Salt Lake City, UT, USA
-    Zip: 84101
-    Phone: 877.736.4080
-    Email Address: mark.tailor@hotwaxmedia.com
-    Shipping Method: FEDEX Ground
-    Billing Method: COD
-    Billing Address:
-    HotWax Media Inc.
-    136 S MAIN ST #A200
-    Salt Lake City, UT, USA
-    Zip: 84101
-    Phone: 877.736.4080
+Cancel an order item
+
+```text
+Order Id: HWMDEMO1001
+Order Status: Cancelled
+Order Items: any two products from catalog.
+Order Items Status: Cancelled
+Customer Name: Mark Tailor
+Shipping Address:
+HotWax Media Inc.
+136 S MAIN ST #A200
+Salt Lake City, UT, USA
+Zip: 84101
+Phone: 877.736.4080
+Email Address: mark.tailor@hotwaxmedia.com
+Shipping Method: FEDEX Ground
+Billing Method: COD
+Billing Address:
+HotWax Media Inc.
+136 S MAIN ST #A200
+Salt Lake City, UT, USA
+Zip: 84101
+Phone: 877.736.4080
+```
 
 ## Solution
 
@@ -72,7 +76,6 @@
 ```xml
 <PaymentMethod fromDate="2024-02-01 19:05:50.167" partyId="MarkCustomer" paymentMethodId="10012" paymentMethodTypeId="EXT_COD"/>
 ```
-
 
 ### Adding payment method
 

@@ -1,5 +1,30 @@
 # Activity 1
 
+Create new order
+
+```text
+Order Id: HWMDEMO1000
+Order Status: Created
+Order Items: any two products from catalog.
+Order Items Status: Created
+Customer Name: Mark Tailor
+Shipping Address:
+HotWax Media Inc.
+136 S MAIN ST #A200
+Salt Lake City, UT, USA
+Zip: 84101
+Phone: 877.736.4080
+Email Address: mark.tailor@hotwaxmedia.com
+Shipping Method: UPS Ground
+Billing Method: Credit Card - Visa 4111 1111 1111 1111
+Billing Address:
+HotWax Media Inc.
+136 S MAIN ST #A200
+Salt Lake City, UT, USA
+Zip: 84101
+Phone: 877.736.4080
+```
+
 1. Creating order
 
    ```xml
@@ -18,7 +43,7 @@
    </entity-engine-xml>
    ```
 
-    ![alt text](https://github.com/puru-khedre/saastechacademy-foundation/assets/101047627/7c830ebf-1187-47a3-9712-de6b5e2f64e4)
+   ![alt text](https://github.com/puru-khedre/saastechacademy-foundation/assets/101047627/7c830ebf-1187-47a3-9712-de6b5e2f64e4)
 
 3. Adding order items
 
@@ -31,7 +56,7 @@
     </entity-engine-xml>
    ```
 
-    ![alt text](https://github.com/puru-khedre/saastechacademy-foundation/assets/101047627/eea49640-9d08-44c4-9665-ef21efb6cf21)
+   ![alt text](https://github.com/puru-khedre/saastechacademy-foundation/assets/101047627/eea49640-9d08-44c4-9665-ef21efb6cf21)
 
 4. Adding billing and shipping location
 
@@ -83,4 +108,4 @@
    </entity-engine-xml>
    ```
 
-    ![alt text](https://github.com/puru-khedre/saastechacademy-foundation/assets/101047627/3bc98cbe-903d-4ce4-ab62-3fbc072795f2)
+   ![alt text](https://github.com/puru-khedre/saastechacademy-foundation/assets/101047627/3bc98cbe-903d-4ce4-ab62-3fbc072795f2)

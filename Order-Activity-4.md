@@ -1,31 +1,34 @@
 # Activity 4
 
-    Order Id: HWMDEMO1001
-    Order Status: Completed
-    Order Items: any two products from catalog.
-    Order Items Status: Completed
-    Customer Name: Mark Tailor
-    Shipping Address:
-    HotWax Media Inc.
-    307 W 200 S
-    Suite 4003
-    Salt Lake City, UT
-    Zip: 84101
-    Phone: 888.405.2667
-    Email Address: <mark.tailor@hotwaxmedia.com>
-    Shipping Method: UPS Ground
-    Billing Method: Credit Card - AMEX
-    Billing Address:
-    HotWax Media Inc.
-    307 W 200 S
-    Suite 4003
-    Salt Lake City, UT
-    Zip: 84101
-    Phone: 888.405.2667
+Fulfill order and move the order to completed status.
 
-    OrderShipment:
+```text
+Order Id: HWMDEMO1001
+Order Status: Completed
+Order Items: any two products from catalog.
+Order Items Status: Completed
+Customer Name: Mark Tailor
+Shipping Address:
+HotWax Media Inc.
+307 W 200 S
+Suite 4003
+Salt Lake City, UT
+Zip: 84101
+Phone: 888.405.2667
+Email Address: <mark.tailor@hotwaxmedia.com>
+Shipping Method: UPS Ground
+Billing Method: Credit Card - AMEX
+Billing Address:
+HotWax Media Inc.
+307 W 200 S
+Suite 4003
+Salt Lake City, UT
+Zip: 84101
+Phone: 888.405.2667
 
-    shipmentId: HwmDemo1000
+OrderShipment:
+shipmentId: HwmDemo1000
+```
 
 ## Solution
 
@@ -41,7 +44,7 @@
     <OrderStatus orderStatusId="HWMDEMO1002CMPL" orderId="HWMDEMO1002" statusId="ORDER_COMPLETED" statusUserLogin="mark-tailor" />
    ```
 
-    ![alt text](<images/Screenshot from 2024-02-06 14-25-49.png>)
+   ![alt text](<images/Screenshot from 2024-02-06 14-25-49.png>)
 
 3. Adding order items
 
@@ -52,15 +55,15 @@
     <OrderStatus orderStatusId="HWMDEMO10022CMPL" orderId="HWMDEMO1002" orderItemSeqId="2" statusId="ITEM_COMPLETED" />
    ```
 
-    ![alt text](<images/Screenshot from 2024-02-06 14-27-34.png>)
+   ![alt text](<images/Screenshot from 2024-02-06 14-27-34.png>)
 
 4. Creating location for billing and shipping
 
-    ```xml
-    <ContactMech contactMechId="HWDEMOADDR1002" contactMechTypeId="POSTAL_ADDRESS" />
-    <PostalAddress 
-    address1="HotWax Media Inc. 307 W 200 S Suite 4003 Salt Lake City, UT" city="Salt Lake City" contactMechId="HWDEMOADDR1002" countryGeoId="USA" postalCode="84101" stateProvinceGeoId="AA" toName="Mark Tailor"/>
-    ```
+   ```xml
+   <ContactMech contactMechId="HWDEMOADDR1002" contactMechTypeId="POSTAL_ADDRESS" />
+   <PostalAddress
+   address1="HotWax Media Inc. 307 W 200 S Suite 4003 Salt Lake City, UT" city="Salt Lake City" contactMechId="HWDEMOADDR1002" countryGeoId="USA" postalCode="84101" stateProvinceGeoId="AA" toName="Mark Tailor"/>
+   ```
 
 5. Adding billing and shipping location
 
@@ -88,7 +91,7 @@
    <TelecomNumber areaCode="405" contactMechId="HWDEMO1002TELE" contactNumber="2667" countryCode="888" />
    ```
 
-7. Adding other contact mechanism
+8. Adding other contact mechanism
 
    ```xml
     <OrderContactMech orderId="HWMDEMO1002" contactMechId="HWDEMO1002TELE" contactMechPurposeTypeId="PHONE_BILLING"/>
@@ -98,7 +101,7 @@
 
    ![alt text](<images/Screenshot from 2024-02-06 15-04-06.png>)
 
-8. Creating ship groups and association with order items
+9. Creating ship groups and association with order items
 
    ```xml
     <OrderItemShipGroup orderId="HWMDEMO1002" shipGroupSeqId="1" shipmentMethodTypeId="GROUND" carrierPartyId="UPS" />
@@ -115,10 +118,10 @@
     <CreditCard paymentMethodId="PAYPREF1002" cardType="CCT_AMERICANEXPRESS" cardNumber="4111111111111113" firstNameOnCard="Mark" lastNameOnCard="Tailor" expireDate="06/2030" />
     ```
 
-9. Adding payment method
+11. Adding payment method
 
-   ```xml
-    <OrderPaymentPreference orderPaymentPreferenceId="HWDEMO1002PAYPREF" orderId="HWMDEMO1002" paymentMethodTypeId="CREDIT_CARD" paymentMethodId="PAYPREF1002" statusId="PAYMENT_AUTHORIZED" />
-   ```
+    ```xml
+     <OrderPaymentPreference orderPaymentPreferenceId="HWDEMO1002PAYPREF" orderId="HWMDEMO1002" paymentMethodTypeId="CREDIT_CARD" paymentMethodId="PAYPREF1002" statusId="PAYMENT_AUTHORIZED" />
+    ```
 
     ![alt text](<images/Screenshot from 2024-02-06 15-06-40.png>)
